@@ -66,6 +66,42 @@
     <div class="badge">
         Terima kasih atas kesabarannya.
     </div>
+    <script>
+document.addEventListener("contextmenu", e => e.preventDefault());
+
+document.addEventListener("keydown", function(e){
+
+    if (
+        e.key === "F12" ||
+        (e.ctrlKey && e.shiftKey && ["i","j","c"].includes(e.key.toLowerCase())) ||
+        (e.ctrlKey && ["u","s","p"].includes(e.key.toLowerCase()))
+    ){
+        e.preventDefault();
+        return false;
+    }
+
+});
+
+(function(){
+
+    const limit = 160;
+
+    setInterval(function(){
+
+        if (
+            window.outerWidth - window.innerWidth > limit ||
+            window.outerHeight - window.innerHeight > limit
+        ){
+
+            document.body.innerHTML =
+                "<h1 style='text-align:center;margin-top:20%;font-family:sans-serif;'>Developer Tools Tidak Diizinkan</h1>";
+
+        }
+
+    },500);
+
+})();
+</script>
 </div>
 
 </body>
