@@ -1,73 +1,99 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Cerita Menjadi Lirik Lagu</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
+
+    <meta name="description" content="Tuliskan cerita Anda dan ubah menjadi lirik lagu yang menyentuh hati melalui Cerita Menjadi Lirik Lagu.">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
     <div class="container">
-      <!-- Banner Sampul -->
-      <div class="banner">
-        <img src="asset/banner.png" alt="Banner Cerita Menjadi Lagu" />
-      </div>
-      <h1>Cerita Menjadi Lirik Lagu</h1>
 
-      <!-- Logo -->
-      <div class="logo">
-        <img src="asset/logo.png" alt="Logo" />
-      </div>
-      <p>Tulis cerita, lalu klik Buat Lirik Lagu.</p>
-      <textarea
-        id="story"
-        rows="10"
-        placeholder="Tulis cerita Anda di sini..."
-      ></textarea>
-      <br />
-      <button onclick="generateSong()">Buat Lirik Lagu</button>
+        <!-- BANNER SAMPUL -->
+        <div class="banner">
+            <img
+                src="asset/banner.png"
+                alt="Banner Cerita Menjadi Lirik Lagu"
+            >
+        </div>
 
-      <div id="result"></div>
+        <!-- JUDUL WEBSITE -->
+        <h1>Cerita Menjadi Lirik Lagu</h1>
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img
+                src="asset/logo.png"
+                alt="Logo Cerita Menjadi Lirik Lagu"
+            >
+        </div>
+
+        <!-- DESKRIPSI -->
+        <p>
+            Tuliskan cerita Anda, lalu biarkan cerita tersebut
+            menjadi inspirasi sebuah lirik lagu.
+        </p>
+
+        <!-- INPUT CERITA -->
+        <textarea
+            id="story"
+            rows="10"
+            placeholder="Tulis cerita Anda di sini..."
+        ></textarea>
+
+        <br>
+
+        <!-- TOMBOL GENERATE -->
+        <button
+            type="button"
+            onclick="generateSong()"
+        >
+            Buat Lirik Lagu
+        </button>
+
+        <!-- HASIL LIRIK -->
+        <div id="result"></div>
+
     </div>
+
+    <!-- PENGAMANAN DASAR -->
     <script>
-        <script>
-document.addEventListener("contextmenu", e => e.preventDefault());
+        // Menonaktifkan klik kanan
+        document.addEventListener("contextmenu", function(event) {
+            event.preventDefault();
+        });
 
-document.addEventListener("keydown", function(e){
+        // Membatasi beberapa shortcut browser
+        document.addEventListener("keydown", function(event) {
 
-    if (
-        e.key === "F12" ||
-        (e.ctrlKey && e.shiftKey && ["i","j","c"].includes(e.key.toLowerCase())) ||
-        (e.ctrlKey && ["u","s","p"].includes(e.key.toLowerCase()))
-    ){
-        e.preventDefault();
-        return false;
-    }
+            const key = event.key.toLowerCase();
 
-});
+            if (
+                event.key === "F12" ||
+                (event.ctrlKey && event.shiftKey &&
+                    ["i", "j", "c"].includes(key)) ||
+                (event.ctrlKey &&
+                    ["u", "s", "p"].includes(key))
+            ) {
+                event.preventDefault();
+                return false;
+            }
 
-(function(){
-
-    const limit = 160;
-
-    setInterval(function(){
-
-        if (
-            window.outerWidth - window.innerWidth > limit ||
-            window.outerHeight - window.innerHeight > limit
-        ){
-
-            document.body.innerHTML =
-                "<h1 style='text-align:center;margin-top:20%;font-family:sans-serif;'>Developer Tools Tidak Diizinkan</h1>";
-
-        }
-
-    },500);
-
-})();
-</script>
+        });
     </script>
-    
+
+    <!-- JAVASCRIPT UTAMA -->
     <script src="js/story.js"></script>
-  </body>
+
+</body>
 </html>
