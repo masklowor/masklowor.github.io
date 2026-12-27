@@ -5,4 +5,63 @@
 /*  http://lomboknetworking.blogspot.com                                   */
 /*                                                                         */
 /***************************************************************************/
-eval(atob("KGZ1bmN0aW9uICgpIHsKICAgICJ1c2Ugc3RyaWN0IjsKCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQogICAgLy8gQ09ORklHVVJBVElPTgogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCiAgICBjb25zdCBTRUNVUklUWV9DT05GSUcgPSB7CiAgICAgICAgZGlzYWJsZVJpZ2h0Q2xpY2s6IHRydWUsCiAgICAgICAgZGlzYWJsZVNob3J0Y3V0czogdHJ1ZSwKICAgICAgICBzaG93V2FybmluZzogdHJ1ZQogICAgfTsKCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQogICAgLy8gV0FSTklORyBNRVNTQUdFCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKICAgIGZ1bmN0aW9uIHNob3dTZWN1cml0eVdhcm5pbmcoKSB7CiAgICAgICAgaWYgKFNFQ1VSSVRZX0NPTkZJRy5zaG93V2FybmluZykgewogICAgICAgICAgICBhbGVydCgiQWN0aW9uIGRpc2FibGVkIGZvciBzZWN1cml0eSByZWFzb25zISIpOwogICAgICAgIH0KICAgIH0KCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQogICAgLy8gRElTQUJMRSBSSUdIVCBDTElDSwogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCiAgICBpZiAoU0VDVVJJVFlfQ09ORklHLmRpc2FibGVSaWdodENsaWNrKSB7CgogICAgICAgIGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoImNvbnRleHRtZW51IiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgICAgICAgICAgIGV2ZW50LnByZXZlbnREZWZhdWx0KCk7CiAgICAgICAgfSk7CgogICAgfQoKICAgIC8vID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAgICAvLyBESVNBQkxFIFNFTEVDVEVEIEtFWUJPQVJEIFNIT1JUQ1VUUwogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCiAgICBpZiAoU0VDVVJJVFlfQ09ORklHLmRpc2FibGVTaG9ydGN1dHMpIHsKCiAgICAgICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigia2V5ZG93biIsIGZ1bmN0aW9uIChldmVudCkgewoKICAgICAgICAgICAgY29uc3Qga2V5ID0gZXZlbnQua2V5LnRvTG93ZXJDYXNlKCk7CgogICAgICAgICAgICBjb25zdCBibG9ja2VkU2hvcnRjdXRzID0gWwogICAgICAgICAgICAgICAgZXZlbnQuY3RybEtleSAmJiBbInUiLCAicyIsICJqIiwgImkiXS5pbmNsdWRlcyhrZXkpLAogICAgICAgICAgICAgICAgZXZlbnQuY3RybEtleSAmJiBldmVudC5zaGlmdEtleSAmJiBrZXkgPT09ICJpIiwKICAgICAgICAgICAgICAgIGV2ZW50LmN0cmxLZXkgJiYgZXZlbnQuc2hpZnRLZXkgJiYga2V5ID09PSAiaiIsCiAgICAgICAgICAgICAgICBldmVudC5jdHJsS2V5ICYmIGV2ZW50LnNoaWZ0S2V5ICYmIGtleSA9PT0gImMiLAogICAgICAgICAgICAgICAga2V5ID09PSAiZjEyIgogICAgICAgICAgICBdOwoKICAgICAgICAgICAgaWYgKGJsb2NrZWRTaG9ydGN1dHMuc29tZShCb29sZWFuKSkgewoKICAgICAgICAgICAgICAgIGV2ZW50LnByZXZlbnREZWZhdWx0KCk7CgogICAgICAgICAgICAgICAgc2hvd1NlY3VyaXR5V2FybmluZygpOwoKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgfQoKICAgICAgICB9LCB0cnVlKTsKCiAgICB9CgogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KICAgIC8vIERJU0FCTEUgRFJBR0dJTkcgT0YgSU1BR0VTCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKICAgIGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoImRyYWdzdGFydCIsIGZ1bmN0aW9uIChldmVudCkgewoKICAgICAgICBpZiAoZXZlbnQudGFyZ2V0ICYmIGV2ZW50LnRhcmdldC50YWdOYW1lID09PSAiSU1HIikgewogICAgICAgICAgICBldmVudC5wcmV2ZW50RGVmYXVsdCgpOwogICAgICAgIH0KCiAgICB9KTsKCiAgICAvLyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQogICAgLy8gU0VDVVJJVFkgSU5JVElBTElaQVRJT04KICAgIC8vID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CgogICAgY29uc29sZS5sb2coCiAgICAgICAgIiVjTG9tYm9rIE5ldHdvcmtpbmciLAogICAgICAgICJmb250LXNpemU6MThweDtmb250LXdlaWdodDpib2xkO2NvbG9yOiMwMDg4Y2M7IgogICAgKTsKCiAgICBjb25zb2xlLmxvZygKICAgICAgICAiV2Vic2l0ZSBzZWN1cml0eSBwcm90ZWN0aW9uIGluaXRpYWxpemVkLiIKICAgICk7Cgp9KSgpOw
+(function () {
+    "use strict";
+
+    // Prevent duplicate initialization
+    if (window.__lombokSecurityInitialized) return;
+    window.__lombokSecurityInitialized = true;
+
+    // ============================================
+    // 1. DISABLE RIGHT CLICK
+    // ============================================
+
+    window.addEventListener("contextmenu", function (event) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        return false;
+    }, true);
+
+    // ============================================
+    // 2. BLOCK SELECTED KEYBOARD SHORTCUTS
+    // ============================================
+
+    window.addEventListener("keydown", function (event) {
+
+        const key = event.key.toLowerCase();
+
+        const blocked =
+            (event.ctrlKey && ["u", "s", "j", "i"].includes(key)) ||
+            (event.ctrlKey && event.shiftKey &&
+                ["i", "j", "c"].includes(key)) ||
+            event.key === "F12";
+
+        if (blocked) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            return false;
+        }
+
+    }, true);
+
+    // ============================================
+    // 3. DISABLE IMAGE DRAGGING
+    // ============================================
+
+    window.addEventListener("dragstart", function (event) {
+
+        if (event.target.closest("img")) {
+            event.preventDefault();
+        }
+
+    }, true);
+
+    // ============================================
+    // 4. INITIALIZATION MESSAGE
+    // ============================================
+
+    console.info(
+        "Lombok Networking Security Protection Initialized."
+    );
+
+})();
